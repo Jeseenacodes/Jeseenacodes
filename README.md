@@ -47,6 +47,7 @@ I recently completed the IBM Data Analytics Professional Certificate and have ap
 ## Certifications
 
 - IBM Data Analytics Professional Certificate
+- Microsoft Power BI Data Analyst 
 
 ---
 
